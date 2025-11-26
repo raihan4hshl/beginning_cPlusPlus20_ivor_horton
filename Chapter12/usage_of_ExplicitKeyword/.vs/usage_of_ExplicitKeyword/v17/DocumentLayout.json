@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Documents\\GitHub\\beginning_cPlusPlus20_ivor_horton\\Chapter12\\usage_of_ExplicitKeyword\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{313F4F1B-334D-4C5F-A384-04C56FFE9BFE}|usage_of_ExplicitKeyword.vcxproj|C:\\Users\\User\\Documents\\GitHub\\beginning_cPlusPlus20_ivor_horton\\Chapter12\\usage_of_ExplicitKeyword\\usage_of_ExplicitKeyword.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{313F4F1B-334D-4C5F-A384-04C56FFE9BFE}|usage_of_ExplicitKeyword.vcxproj|solutionrelative:usage_of_ExplicitKeyword.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{313F4F1B-334D-4C5F-A384-04C56FFE9BFE}|usage_of_ExplicitKeyword.vcxproj|C:\\Users\\User\\Documents\\GitHub\\beginning_cPlusPlus20_ivor_horton\\Chapter12\\usage_of_ExplicitKeyword\\Cube.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{313F4F1B-334D-4C5F-A384-04C56FFE9BFE}|usage_of_ExplicitKeyword.vcxproj|solutionrelative:Cube.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{313F4F1B-334D-4C5F-A384-04C56FFE9BFE}|usage_of_ExplicitKeyword.vcxproj|C:\\Users\\User\\Documents\\GitHub\\beginning_cPlusPlus20_ivor_horton\\Chapter12\\usage_of_ExplicitKeyword\\Cube.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{313F4F1B-334D-4C5F-A384-04C56FFE9BFE}|usage_of_ExplicitKeyword.vcxproj|solutionrelative:Cube.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cube.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\beginning_cPlusPlus20_ivor_horton\\Chapter12\\usage_of_ExplicitKeyword\\Cube.cpp",
+              "RelativeDocumentMoniker": "Cube.cpp",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\beginning_cPlusPlus20_ivor_horton\\Chapter12\\usage_of_ExplicitKeyword\\Cube.cpp",
+              "RelativeToolTip": "Cube.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T12:16:34.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cube.h",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\beginning_cPlusPlus20_ivor_horton\\Chapter12\\usage_of_ExplicitKeyword\\Cube.h",
+              "RelativeDocumentMoniker": "Cube.h",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\beginning_cPlusPlus20_ivor_horton\\Chapter12\\usage_of_ExplicitKeyword\\Cube.h",
+              "RelativeToolTip": "Cube.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-24T12:08:35.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "usage_of_ExplicitKeyword.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\beginning_cPlusPlus20_ivor_horton\\Chapter12\\usage_of_ExplicitKeyword\\usage_of_ExplicitKeyword.cpp",
+              "RelativeDocumentMoniker": "usage_of_ExplicitKeyword.cpp",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\beginning_cPlusPlus20_ivor_horton\\Chapter12\\usage_of_ExplicitKeyword\\usage_of_ExplicitKeyword.cpp",
+              "RelativeToolTip": "usage_of_ExplicitKeyword.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-24T12:07:22.931Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
